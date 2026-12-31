@@ -1,0 +1,27 @@
+﻿# The GitHub repository is public, so this is an allow-list: everything is ignored unless a line below lets it in.
+# A new module of the agent needs one line here. Never in the repository: keys, face images, datasets, model files,
+# research notes and results, the .md files that Claude reads, and experiment scripts.
+*
+!*/
+
+!/.gitignore
+!/.env.example
+
+# the agent and what it imports
+!/experiments/identity/agent_env.py
+!/experiments/identity/arcface.py
+!/experiments/identity/caps_v6.py
+!/experiments/identity/displace_reshape.py
+!/experiments/identity/heaviness.py
+!/experiments/identity/lab_lift.py
+!/experiments/identity/landmarks106.py
+!/experiments/identity/layer_export.py
+!/experiments/identity/mcp_client.py
+!/experiments/identity/metric_gate.py
+!/experiments/identity/nemotron_runner.py
+!/experiments/identity/photo_source.py
+!/experiments/identity/skin_even.py
+!/experiments/identity/skin_mask.py
+!/experiments/identity/slider_reshape.py
+!/experiments/identity/style_tool.py
+!/experiments/identity/styles.py
